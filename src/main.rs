@@ -5,6 +5,17 @@ mod gateway {
     pub mod types;
 }
 
+mod shared {
+    pub mod redis;
+}
+
+mod limits {
+    pub mod get_current_burst_hits;
+    pub mod get_current_connections;
+    pub mod get_current_rate_hits;
+    pub mod get_current_rate_window;
+}
+
 use gateway::create_server::create_server;
 use gateway::types::GatewayConfig;
 use std::env;
