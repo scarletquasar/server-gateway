@@ -1,0 +1,25 @@
+{
+  "servers": [
+    {
+      "route": "/api/service1",
+      "host": "127.0.0.1",
+      "port": 8081,
+      "use_tls": false,
+      "copy_headers": true,
+      "copy_body": true
+    },
+    {
+      "route": "/api/service2",
+      "host": "127.0.0.1",
+      "port": 8443,
+      "use_tls": true,
+      "copy_headers": false,
+      "copy_body": true
+    }
+  ],
+  "max_connections": 1000,
+  "global_timeout_ms": 5000,
+  "global_rate_limit_ms": 100,
+  "global_burst_limit_ms": 50,
+  "global_rate_limit_window_ms": 60000
+}
